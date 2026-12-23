@@ -1,6 +1,6 @@
 # Daniel Saadia
 
-Developer in Paris, building since 2015. I care about clean architecture, small reviewable changes, and agentic dev workflows that don't trade code quality for speed.
+Software Engineer in Paris, building since 2015. I care about clean architecture, small reviewable changes, and agentic dev workflows that don't trade code quality for speed.
 
 ## Open source
 
